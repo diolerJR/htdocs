@@ -1,0 +1,555 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #212121;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #d3d3d3;
+    min-height: 100vh;
+}
+
+/* Navegación */
+.navbar {
+    background-color: #171717;
+    box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.4);
+    padding: 1em 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    color: white;
+    font-size: 1.5em;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 2em;
+    list-style: none;
+}
+
+.nav-menu li a {
+    color: #d3d3d3;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-menu li a:hover {
+    color: white;
+}
+
+.badge {
+    background-color: #b71c1c;
+    color: white;
+    padding: 0.2em 0.5em;
+    border-radius: 10px;
+    font-size: 0.8em;
+    margin-left: 0.3em;
+}
+
+/* Container principal */
+.container {
+    max-width: 1000px;
+    margin: 2em auto;
+    padding: 0 2em;
+}
+
+/* Header del perfil */
+.perfil-header {
+    background-color: #171717;
+    border-radius: 25px;
+    padding: 2em;
+    box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.4);
+    margin-bottom: 2em;
+    display: flex;
+    gap: 2em;
+    align-items: center;
+}
+
+.perfil-header:hover {
+    border: 1px solid black;
+}
+
+.foto-perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+
+.foto-perfil img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.foto-perfil input[type="file"] {
+    display: none;
+}
+
+.btn-cambiar-foto,
+.btn-eliminar-foto {
+    padding: 0.5em 1em;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    transition: 0.4s ease-in-out;
+    background-color: #252525;
+    color: white;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+.btn-cambiar-foto:hover,
+.btn-eliminar-foto:hover {
+    background-color: black;
+}
+
+.info-perfil {
+    flex: 1;
+}
+
+.info-perfil h1 {
+    color: white;
+    font-size: 2em;
+    margin-bottom: 0.5em;
+}
+
+.biografia {
+    color: #d3d3d3;
+    margin-bottom: 1em;
+    line-height: 1.5;
+}
+
+.info-adicional {
+    color: #d3d3d3;
+    margin-bottom: 1em;
+    line-height: 1.8;
+}
+
+.btn-editar-perfil,
+.btn-cerrar-cuenta {
+    padding: 0.6em 1.5em;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    transition: 0.4s ease-in-out;
+    background-color: #252525;
+    color: white;
+    cursor: pointer;
+    margin-right: 1em;
+    margin-top: 1em;
+}
+
+.btn-editar-perfil:hover {
+    background-color: black;
+}
+
+.btn-cerrar-cuenta:hover {
+    background-color: #b71c1c;
+}
+
+.estadisticas {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+
+
+.stat {
+    text-align: center;
+    padding: 1em;
+    background-color: #252525;
+    border-radius: 10px;
+    box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.stat strong {
+    display: block;
+    color: white;
+    font-size: 1.5em;
+}
+
+.stat span {
+    color: #d3d3d3;
+    font-size: 0.9em;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-contenido {
+    background-color: #171717;
+    padding: 2em;
+    border-radius: 25px;
+    box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.4);
+    width: 500px;
+    max-width: 90%;
+}
+
+.modal-contenido h2 {
+    color: white;
+    margin-bottom: 1.5em;
+    text-align: center;
+}
+
+.modal-contenido label {
+    display: block;
+    color: #d3d3d3;
+    margin-bottom: 0.5em;
+    margin-top: 1em;
+}
+
+.modal-contenido input,
+.modal-contenido textarea {
+    width: 100%;
+    padding: 0.8em;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: #252525;
+    color: #d3d3d3;
+    box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.modal-contenido button {
+    padding: 0.8em 2em;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    transition: 0.4s ease-in-out;
+    background-color: #252525;
+    color: white;
+    cursor: pointer;
+    margin-top: 1.5em;
+    margin-right: 1em;
+}
+
+.modal-contenido button:hover {
+    background-color: black;
+}
+
+.btn-cancelar:hover {
+    background-color: #b71c1c;
+}
+
+/* Card crear post */
+.card {
+    background-color: #171717;
+    border-radius: 25px;
+    padding: 2em;
+    box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.4);
+    margin-bottom: 2em;
+}
+
+.card:hover {
+    border: 1px solid black;
+}
+
+.card h2 {
+    color: white;
+    font-size: 1.3em;
+    margin-bottom: 1.5em;
+}
+
+.card textarea {
+    width: 100%;
+    padding: 1em;
+    border-radius: 15px;
+    border: none;
+    outline: none;
+    background-color: #252525;
+    color: #d3d3d3;
+    box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+    font-family: inherit;
+    resize: vertical;
+    min-height: 100px;
+}
+
+.opciones-post {
+    display: flex;
+    gap: 1em;
+    margin: 1.5em 0;
+}
+
+.upload-btn {
+    padding: 0.8em 1.5em;
+    border-radius: 10px;
+    background-color: #252525;
+    color: #d3d3d3;
+    cursor: pointer;
+    transition: 0.4s ease-in-out;
+    box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.upload-btn:hover {
+    background-color: black;
+    color: white;
+}
+
+.upload-btn input[type="file"] {
+    display: none;
+}
+
+.btn-publicar {
+    width: 100%;
+    padding: 1em;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    transition: 0.4s ease-in-out;
+    background-color: #252525;
+    color: white;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.btn-publicar:hover {
+    background-color: black;
+}
+
+/* Feed de posts */
+.feed h2 {
+    color: white;
+    font-size: 1.5em;
+    margin-bottom: 1.5em;
+}
+
+.post {
+    background-color: #171717;
+    border-radius: 25px;
+    padding: 1.5em;
+    box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.4);
+    margin-bottom: 2em;
+}
+
+.post:hover {
+    border: 1px solid black;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    margin-bottom: 1em;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.post-info {
+    flex: 1;
+}
+
+.post-info strong {
+    color: white;
+    display: block;
+}
+
+.fecha {
+    color: #d3d3d3;
+    font-size: 0.85em;
+}
+
+.editado {
+    color: #888;
+    font-size: 0.8em;
+    font-style: italic;
+    margin-left: 0.5em;
+}
+
+.post-contenido {
+    margin-bottom: 1.5em;
+}
+
+.post-contenido p {
+    color: #d3d3d3;
+    line-height: 1.6;
+    margin-bottom: 1em;
+}
+
+.post-imagen {
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 1em;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.post-imagen img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.archivo-adjunto {
+    background-color: #252525;
+    padding: 1em;
+    border-radius: 10px;
+    margin-top: 1em;
+    box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.archivo-adjunto a {
+    color: #d3d3d3;
+    text-decoration: none;
+}
+
+.archivo-adjunto a:hover {
+    color: white;
+}
+
+.post-footer {
+    border-top: 1px solid #252525;
+    padding-top: 1em;
+}
+
+.reacciones {
+    display: flex;
+    gap: 1em;
+    margin-bottom: 1em;
+}
+
+.btn-reaccion {
+    padding: 0.5em 1em;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background-color: #252525;
+    color: #d3d3d3;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 0.9em;
+}
+
+.btn-reaccion:hover {
+    background-color: black;
+    color: white;
+}
+
+.btn-reaccion.active {
+    background-color: #b71c1c;
+    color: white;
+}
+
+.btn-reaccion span {
+    margin-left: 0.3em;
+}
+
+.post-stats {
+    margin-bottom: 1em;
+}
+
+.link-comentarios {
+    color: #d3d3d3;
+    text-decoration: none;
+}
+
+.link-comentarios:hover {
+    color: white;
+}
+
+.post-acciones {
+    display: flex;
+    gap: 1em;
+}
+
+.btn-editar,
+.btn-eliminar {
+    padding: 0.5em 1.2em;
+    border-radius: 5px;
+    border: none;
+    text-decoration: none;
+    transition: 0.4s ease-in-out;
+    background-color: #252525;
+    color: white;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 0.9em;
+}
+
+.btn-editar:hover {
+    background-color: black;
+}
+
+.btn-eliminar:hover {
+    background-color: #b71c1c;
+}
+
+/* Ancho de la barra */
+::-webkit-scrollbar {
+    width: 8px;              /* Cambia el ancho */
+}
+
+/* Fondo del “raíl” */
+::-webkit-scrollbar-track {
+    background: #171717;     /* Color de fondo */
+}
+
+/* Barra que se mueve */
+::-webkit-scrollbar-thumb {
+    background: #090979;     /* Color de la barra */
+    border-radius: 4px;
+}
+
+/* Color al pasar el ratón */
+::-webkit-scrollbar-thumb:hover {
+    background: #1a82ea;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .perfil-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    .estadisticas {
+        flex-direction: row;
+        justify-content: space-around;
+        width: 100%;
+    }
+}

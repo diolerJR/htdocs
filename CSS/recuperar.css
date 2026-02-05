@@ -1,0 +1,118 @@
+/* Fondo general y centrado del formulario */
+body {
+    background: #212121;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+}
+
+/* Tarjeta principal */
+.form-recuperar {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 2em;
+    background-color: #171717;
+    border-radius: 25px;
+    box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.4);
+    width: 340px;
+}
+
+/* Título */
+#heading-recuperar {
+    text-align: center;
+    margin: 0 0 1.5em 0;
+    color: #ffffff;
+    font-size: 1.2em;
+}
+
+/* Campo de entrada (igual que login/registro) */
+.field-recuperar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    border-radius: 25px;
+    padding: 0.6em;
+    background-color: #171717;
+    box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.input-field-recuperar {
+    background: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    color: #d3d3d3;
+}
+
+/* Botón principal */
+.btn-recuperar {
+    display: flex;
+    justify-content: center;
+    margin-top: 2em;
+}
+
+.button-recuperar {
+    padding: 0.5em;
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    transition: 0.4s ease-in-out;
+    background-color: #252525;
+    color: white;
+    cursor: pointer;
+}
+
+.button-recuperar:hover {
+    background-color: #b71c1c;
+    color: white;
+}
+
+/* Texto informativo bajo el botón */
+.texto-info {
+    margin-top: 1em;
+    text-align: center;
+    color: #d3d3d3;
+    font-size: 0.9em;
+}
+
+/* Mensajes de error o éxito si los usas en recuperar.php */
+.error-message,
+.success-message {
+    background-color: #b71c1c; /* cambia a verde para success si quieres */
+    color: #fff;
+    padding: 0.8em;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 2px 4px 0 rgba(0,0,0,0.6);
+    margin-bottom: 10px;
+}
+
+.success-message {
+    background-color: #2e7d32;
+}
+
+/* Scrollbar igual que login/registro */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #171717;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #090979;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #1a82ea;
+}

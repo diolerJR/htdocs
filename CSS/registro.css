@@ -1,0 +1,117 @@
+body {
+    background: #212121;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 2em;
+    background-color: #171717;
+    border-radius: 25px;
+    box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.4);
+    width: 340px;
+}
+
+#heading {
+    text-align: center;
+    margin: 0 0 1.5em 0;
+    color: #ffffff;
+    font-size: 1.2em;
+}
+
+.field {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    border-radius: 25px;
+    padding: 0.6em;
+    background-color: #171717;
+    box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.input-field {
+    background: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    color: #d3d3d3;
+}
+
+.form .btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 2.0em;
+}
+
+.button3 {
+    padding: 0.5em;
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    transition: 0.4s ease-in-out;
+    background-color: #252525;
+    color: white;
+    cursor: pointer;
+}
+
+.button3:hover {
+    background-color: #b71c1c;
+    color: white;
+}
+
+.error-message {
+    background-color: #b71c1c;
+    color: #fff;
+    padding: 0.8em;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 2px 4px 0 rgba(0,0,0,0.6);
+    margin-bottom: 10px;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 1em;
+    color: #d3d3d3;
+}
+
+.login-link a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* Ancho de la barra */
+::-webkit-scrollbar {
+    width: 8px;              /* Cambia el ancho */
+}
+
+/* Fondo del “raíl” */
+::-webkit-scrollbar-track {
+    background: #171717;     /* Color de fondo */
+}
+
+/* Barra que se mueve */
+::-webkit-scrollbar-thumb {
+    background: #090979;     /* Color de la barra */
+    border-radius: 4px;
+}
+
+/* Color al pasar el ratón */
+::-webkit-scrollbar-thumb:hover {
+    background: #1a82ea;
+}

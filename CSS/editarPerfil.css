@@ -1,0 +1,224 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fondo y tipografía */
+body {
+  background: #212121;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #d3d3d3;
+  min-height: 100vh;
+}
+
+/* Navegación */
+.navbar {
+    background-color: #171717;
+    box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.4);
+    padding: 1em 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    color: white;
+    font-size: 1.5em;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 2em;
+    list-style: none;
+}
+
+.nav-menu li a {
+    color: #d3d3d3;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-menu li a:hover {
+    color: white;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 800px;
+  margin: 2em auto;
+  padding: 0 2em;
+}
+
+/* Tarjeta de edición de perfil */
+.perfil-header {
+  background-color: #171717;
+  border-radius: 25px;
+  padding: 2em;
+  box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+}
+
+.perfil-header:hover {
+  border: 1px solid black;
+}
+
+/* Bloque de foto */
+.foto-perfil {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+}
+
+.foto-perfil img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.foto-perfil input[type="file"] {
+  display: none;
+}
+
+/* Botones de imagen */
+.btn-cambiar-foto,
+.btn-eliminar-foto {
+  padding: 0.5em 1.2em;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  transition: 0.4s ease-in-out;
+  background-color: #252525;
+  color: white;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+.btn-eliminar-foto {
+  background-color: #252525;
+}
+
+.btn-cambiar-foto:hover,
+.btn-eliminar-foto:hover {
+  background-color: black;
+}
+
+/* Formulario de datos del perfil */
+.info-perfil h1 {
+  color: white;
+  font-size: 1.6em;
+  margin-bottom: 1em;
+  text-align: center;
+}
+
+.form-editar-perfil {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.form-editar-perfil label {
+    font-size: 0.9em;
+    color: #bbbbbb;
+}
+
+.form-editar-perfil input,
+.form-editar-perfil textarea {
+  width: 100%;
+  padding: 0.8em;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background-color: #252525;
+  color: #d3d3d3;
+  box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+  font-family: inherit;
+}
+
+.form-editar-perfil textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4em;
+}
+
+.form-row {
+    display: flex;
+    gap: 1em;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+/* Botón guardar */
+.btn-guardar-perfil {
+  margin-top: 1em;
+  padding: 0.8em 1.5em;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: #252525;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.4s ease-in-out;
+  align-self: flex-end;
+}
+
+.btn-guardar-perfil:hover {
+  background-color: black;
+}
+
+/* Ancho de la barra */
+::-webkit-scrollbar {
+    width: 8px;              /* Cambia el ancho */
+}
+
+/* Fondo del “raíl” */
+::-webkit-scrollbar-track {
+    background: #171717;     /* Color de fondo */
+}
+
+/* Barra que se mueve */
+::-webkit-scrollbar-thumb {
+    background: #090979;     /* Color de la barra */
+    border-radius: 4px;
+}
+
+/* Color al pasar el ratón */
+::-webkit-scrollbar-thumb:hover {
+    background: #1a82ea;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1em;
+  }
+
+  .perfil-header {
+    padding: 1.5em;
+  }
+}

@@ -1,0 +1,151 @@
+/* Fondo general y centrado del contenido */
+body {
+  background: #1e1e1e;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* Contenedor principal del formulario */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 2.2em;
+  background-color: #151515;
+  border-radius: 22px;
+  box-shadow: 0 6px 26px rgba(0, 0, 0, 0.55);
+  width: 360px;
+  box-sizing: border-box;
+  border: 1px solid transparent;
+  transition: border 0.2s ease, transform 0.2s ease;
+}
+
+.form:hover {
+  border-color: #000;
+  transform: translateY(-1px);
+}
+
+/* Título del formulario */
+#heading {
+  text-align: center;
+  margin-bottom: 1.8em;
+  color: #ffffff;
+  font-size: 1.25em;
+  letter-spacing: 0.04em;
+}
+
+/* Campo de entrada con icono */
+.field {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6em;
+  border-radius: 999px;
+  padding: 0.65em 0.9em;
+  background-color: #181818;
+  box-shadow: inset 1px 3px 8px rgba(0, 0, 0, 0.85);
+  color: #ffffff;
+}
+
+.input-icon {
+  height: 1.2em;
+  width: 1.2em;
+  fill: #ffffff;
+}
+
+/* Input de texto */
+.input-field {
+  background: transparent;
+  border: none;
+  outline: none;
+  width: 100%;
+  color: #d4d4d4;
+  font-size: 0.95em;
+}
+
+/* Contenedor de botones */
+.form .btn {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  margin-top: 2.3em;
+  gap: 0.6em;
+}
+
+/* Botones principales */
+.button1,
+.button2,
+.button3 {
+  padding: 0.55em 1.3em;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background-color: #262626;
+  color: #ffffff;
+  font-size: 0.9em;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.1s ease;
+}
+
+.button1:hover,
+.button2:hover {
+  background-color: #000000;
+  transform: translateY(-1px);
+}
+
+.button3 {
+  margin-top: 0.4em;
+  width: 100%;
+  text-align: center;
+}
+
+.button3:hover {
+  background-color: #c62828;
+  transform: translateY(-1px);
+}
+
+/* Mensajes de error y éxito */
+.error-message,
+.success-message {
+  padding: 0.7em 1em;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: 600;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.65);
+  margin-bottom: 0.9em;
+  font-size: 0.9em;
+}
+
+.error-message {
+  background-color: #c0392b;
+  color: #ffffff;
+}
+
+.success-message {
+  background-color: #27ae60;
+  color: #ffffff;
+}
+
+/* Scrollbar personalizada (Webkit) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #151515;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #0b84ff, #673ab7);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #1f9dff, #7e57c2);
+}
